@@ -1,0 +1,60 @@
+\chapter{Desarrollo}
+\section{Circuito amplificador de instrumentación}
+En la figura \ref{fig:circuitoAmp} se presenta un amplificador de instrumentación, cuya ganancia 
+puede ser controlada mediante la resistencia variable $R_1$. En la salida posee un amplificador 
+no inversor y la ganancia de este último también puede ser controlada, mediante $R_7$.
+
+\begin{figure}[h!]
+	\begin{center}
+		\includegraphics[scale=2.55, keepaspectratio]{../imagenes/circuito.png}
+		\caption{Circuito amplificador de instrumentacion}
+		\label{fig:circuitoAmp}
+	\end{center}
+\end{figure}
+
+\newpage
+
+\section{Mediciones}
+A continuación se llevan a cabo las mediciones y cálculos para la obtención de los 
+parámetros descriptos en un principio.
+
+\subsection{Relación de rechazo al modo común y Ganancias}
+Para la medición de la RRMC se obtienen las ganancias a modo común y diferencial manteniendo fijas 
+las resistencias variables entre procedimientos y desconectando la última etapa amplificadora 
+(amplificador no inversor).
+
+Se procede a conectar el circuito con sus entradas en modo común a un 
+generador de funciones, aplicando una amplitud de $1 V_{pp}$ a una frecuencia de $25 Hz$, como 
+se indica en la figura \ref{fig:circuitoModoComun}.
+
+\begin{figure}[h!]
+	\begin{center}
+		\includegraphics[scale=0.8, keepaspectratio]{../imagenes/circModoComun.png}
+		\caption{Circuito en modo comun}
+		\label{fig:circuitoModoComun}
+	\end{center}
+\end{figure}
+
+La ganancia en modo común obtenida es:
+$$A_{mc} = \frac{V_o}{V_i} = \frac{0,16 V_{pp}}{1 V_{pp}} = 0,16$$
+
+A continuación se conecta la entrada del circuito a modo diferencial, reduciendo a la amplitud 
+a $1 mV_{pp}$ como se observa en la figura \ref{fig:circuitoModoDif}.
+
+\begin{figure}[h!]
+	\begin{center}
+		\includegraphics[scale=0.8, keepaspectratio]{../imagenes/circModoDif.png}
+		\caption{Circuito en modo diferencial}
+		\label{fig:circuitoModoDif}
+	\end{center}
+\end{figure}
+
+La ganancia a modo diferencial es:
+$$A_{md} = \frac{V_o}{V_i} = \frac{21,6 V_{pp}}{0,02 V_{pp}} = 1080$$
+
+\subsubsection{Resultados}
+
+Finalmente la Relación de Rechazo al Modo Común (RRMC) estará dada por:
+
+$$RRMC = 20 * \log{\frac{A_{md}}{A_{mc}}} = 20 * \log{\frac{1080}{0,16}}$$
+$$\boxed{RRMC = 76,59 dB}$$
