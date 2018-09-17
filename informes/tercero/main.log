@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2018.9.3)  17 SEP 2018 14:57
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2019/dev/Debian) (preloaded format=pdflatex 2018.9.3)  17 SEP 2018 15:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1919,18 +1919,18 @@ Package babel Info: Redefining spanish shorthand "!
 (babel)             in language  on input line 21.
 Package babel Info: Redefining spanish shorthand "?
 (babel)             in language  on input line 21.
-<./entradas/../imagenes/circModoComun.png, id=88, 303.1325pt x 170.6375pt>
+<./entradas/../imagenes/circModoComun.png, id=88, 72.7518pt x 40.953pt>
 File: ./entradas/../imagenes/circModoComun.png Graphic file (type png)
 <use ./entradas/../imagenes/circModoComun.png>
 Package pdftex.def Info: ./entradas/../imagenes/circModoComun.png  used on inpu
 t line 32.
-(pdftex.def)             Requested size: 242.50633pt x 136.51016pt.
-<./entradas/../imagenes/circModoDif.png, id=90, 304.13625pt x 206.7725pt>
+(pdftex.def)             Requested size: 254.6306pt x 143.33508pt.
+<./entradas/../imagenes/circModoDif.png, id=90, 72.9927pt x 49.6254pt>
 File: ./entradas/../imagenes/circModoDif.png Graphic file (type png)
 <use ./entradas/../imagenes/circModoDif.png>
 Package pdftex.def Info: ./entradas/../imagenes/circModoDif.png  used on input 
 line 46.
-(pdftex.def)             Requested size: 243.30933pt x 165.41821pt.
+(pdftex.def)             Requested size: 255.47377pt x 173.6884pt.
 Package babel Info: Redefining spanish shorthand <<
 (babel)             in language  on input line 53.
 Package babel Info: Redefining spanish shorthand >>
@@ -1958,24 +1958,24 @@ Package babel Info: Redefining spanish shorthand "?
  [3 <./entradas/../imagenes/circModoComun.png> <./entradas/../imagenes/circModo
 Dif.png>]
 Package babel Info: Redefining spanish shorthand <<
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 Package babel Info: Redefining spanish shorthand >>
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 Package babel Info: Redefining spanish shorthand "=
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 Package babel Info: Redefining spanish shorthand "~
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 Package babel Info: Redefining spanish shorthand "!
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 Package babel Info: Redefining spanish shorthand "?
-(babel)             in language  on input line 62.
+(babel)             in language  on input line 66.
 )
-Underfull \hbox (badness 10000) in paragraph at lines 66--42
+Underfull \hbox (badness 10000) in paragraph at lines 70--42
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--42
+Underfull \hbox (badness 10000) in paragraph at lines 70--42
 
  []
 
@@ -2066,7 +2066,7 @@ Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 45.
 Here is how much of TeX's memory you used:
  52418 strings out of 492641
  1250952 string characters out of 6131788
- 1625041 words of memory out of 5000000
+ 1625083 words of memory out of 5000000
  55591 multiletter control sequences out of 15000+600000
  552665 words of font info for 108 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -2081,9 +2081,9 @@ type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
 sfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
 /cm/cmsy8.pfb>
-Output written on main.pdf (7 pages, 185426 bytes).
+Output written on main.pdf (7 pages, 186534 bytes).
 PDF statistics:
- 150 PDF objects out of 1000 (max. 8388607)
+ 152 PDF objects out of 1000 (max. 8388607)
  125 compressed objects within 2 object streams
  22 named destinations out of 1000 (max. 500000)
  108 words of extra memory for PDF output out of 10000 (max. 10000000)

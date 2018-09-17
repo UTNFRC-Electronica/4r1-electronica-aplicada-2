@@ -20,7 +20,7 @@ parámetros descriptos en un principio.
 
 \subsection{Relación de rechazo al modo común y Ganancias}
 Para la medición de la RRMC se obtienen las ganancias a modo común y diferencial, y en este ultimo
-caso, ajustando las resistencias variables hasta lograr la mayor ganancia y manteniendolas fijas 
+caso, ajustando las resistencias variables hasta lograr la mayor ganancia, manteniendolas fijas 
 entre procedimientos y desconectando la última etapa amplificadora (amplificador no inversor).
 
 Se procede a conectar el circuito con sus entradas en modo común a un 
@@ -29,7 +29,7 @@ se indica en la figura \ref{fig:circuitoModoComun}.
 
 \begin{figure}[h!]
 	\begin{center}
-		\includegraphics[scale=0.8, keepaspectratio]{../imagenes/circModoComun.png}
+		\includegraphics[scale=3.5, keepaspectratio]{../imagenes/circModoComun.png}
 		\caption{Circuito en modo comun}
 		\label{fig:circuitoModoComun}
 	\end{center}
@@ -39,18 +39,22 @@ La ganancia en modo común obtenida es:
 $$A_{mc} = \frac{V_o}{V_i} = \frac{0,16 V_{pp}}{1 V_{pp}} = 0,16$$
 
 A continuación se conecta la entrada del circuito a modo diferencial, reduciendo a la amplitud 
-a $1 mV_{pp}$ como se observa en la figura \ref{fig:circuitoModoDif}.
+a $20 mV_{pp}$ como se observa en la figura \ref{fig:circuitoModoDif}.
 
 \begin{figure}[h!]
 	\begin{center}
-		\includegraphics[scale=0.8, keepaspectratio]{../imagenes/circModoDif.png}
+		\includegraphics[scale=3.5, keepaspectratio]{../imagenes/circModoDif.png}
 		\caption{Circuito en modo diferencial}
 		\label{fig:circuitoModoDif}
 	\end{center}
 \end{figure}
 
 La ganancia a modo diferencial es:
-$$A_{md} = \frac{V_o}{V_i} = \frac{21,6 V_{pp}}{0,02 V_{pp}} = 1080$$
+$$A_{md} = \frac{V_o}{V_i} = \frac{21,6 V_{pp}}{0,02 V_{pp}} = 1080$$ veces.
+
+Convirtiendo a decibeles:
+
+$$A_{md} = 20 * \log{1080 veces}$$
 
 \subsubsection{Resultados}
 
