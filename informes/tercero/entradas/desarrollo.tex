@@ -19,9 +19,9 @@ A continuación se llevan a cabo las mediciones y cálculos para la obtención d
 parámetros descriptos en un principio.
 
 \subsection{Relación de rechazo al modo común y Ganancias}
-Para la medición de la RRMC se obtienen las ganancias a modo común y diferencial manteniendo fijas 
-las resistencias variables entre procedimientos y desconectando la última etapa amplificadora 
-(amplificador no inversor).
+Para la medición de la RRMC se obtienen las ganancias a modo común y diferencial, y en este ultimo
+caso, ajustando las resistencias variables hasta lograr la mayor ganancia y manteniendolas fijas 
+entre procedimientos y desconectando la última etapa amplificadora (amplificador no inversor).
 
 Se procede a conectar el circuito con sus entradas en modo común a un 
 generador de funciones, aplicando una amplitud de $1 V_{pp}$ a una frecuencia de $25 Hz$, como 
@@ -58,3 +58,37 @@ Finalmente la Relación de Rechazo al Modo Común (RRMC) estará dada por:
 
 $$RRMC = 20 * \log{\frac{A_{md}}{A_{mc}}} = 20 * \log{\frac{1080}{0,16}}$$
 $$\boxed{RRMC = 76,59 dB}$$
+
+\subsection{Ancho de Banda}
+Para llevar a cabo esta medición se realiza un barrido en frecuencia mediante la utilización 
+del generador de funciones. En esta experiencia se tomaron 20 puntos.
+
+Se toma como frecuencia inicial para el barrido 0,05 Hz y una amplitud de $20 mV_{pp}$.
+\\~\\~\\
+\begin{tikzpicture}
+\begin{axis}[
+    title={Ancho de banda},
+	xmode=log,
+    xlabel={Frecuencia [Hz]},
+    ylabel={Ganancia [dB]},
+    xmin=1e-2, xmax=1e3,
+    ymin=400, ymax=1350,
+	width=15cm,
+	height=10cm,
+	grid=both,
+	legend pos=north west,
+	major grid style={black!50}
+]
+
+\addplot[
+    color=blue,
+    mark=halfcircle*,
+    ]
+    coordinates {
+	    (0.05,750)(0.067,800)(0.1,1000)(0.16,1125)(0.2,1175)(0.3,1176)(0.55,1250)(17.45,1200)
+	    (26.9,1160)(33.55,1130)(37,1110)(40.7,1080)(50.2,1020)(60,960)(71,900)(80,840)(85,820)
+	    (90,780)(95,760)(100,740)
+    };
+
+\end{axis}
+\end{tikzpicture}
